@@ -1,0 +1,12 @@
+1. Welcome to the Python-and-Django wiki!
+2.__init__.py
+3.admin.py
+4.apps.py
+5.migrations
+6.models.py
+7.static
+8.templates
+9.tests.py
+10.urls.py
+11.util.py
+12.views.py
